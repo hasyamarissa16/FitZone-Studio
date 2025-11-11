@@ -1,0 +1,171 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #7C3AED, #10B981);
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #10B981 !important;
+}
+
+/* Hero Section */
+.hero {
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Cards */
+.program-card {
+  border: none;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+  color: #7C3AED;
+  font-weight: 600;
+}
+
+.card-body p {
+  color: #555;
+}
+
+/* Schedule Table Styling */
+.schedule-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  color: #333;
+}
+
+.schedule-table thead {
+  background: linear-gradient(135deg, #7C3AED, #10B981);
+  color: white;
+}
+
+.schedule-table th {
+  padding: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.schedule-table td {
+  padding: 15px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.schedule-table tr:hover td {
+  background-color: #f3f0ff;
+  transform: scale(1.01);
+}
+
+/* Class color themes */
+.yoga {
+  background-color: #C4B5FD; /* soft purple */
+  color: #3B0764;
+  font-weight: 600;
+}
+
+.zumba {
+  background-color: #FDE68A; /* yellow */
+  color: #78350F;
+  font-weight: 600;
+}
+
+.hiit {
+  background-color: #FCA5A5; /* red */
+  color: #7F1D1D;
+  font-weight: 600;
+}
+
+.strength {
+  background-color: #A7F3D0; /* mint green */
+  color: #064E3B;
+  font-weight: 600;
+}
+
+.pilates {
+  background-color: #93C5FD; /* blue */
+  color: #1E3A8A;
+  font-weight: 600;
+}
+
+.boxing {
+  background-color: #F9A8D4; /* pink */
+  color: #831843;
+  font-weight: 600;
+}
+
+/* Form Text Colors */
+form {
+  color: #222;
+}
+
+form label {
+  color: #000;
+}
+
+form input,
+form select {
+  color: #111;
+  background-color: #f9f9f9;
+}
+
+::placeholder {
+  color: #aaa;
+}
+
+h2 {
+  color: #fff;
+}
+
+ /* Popup (Modal) text color */
+    #successModal .modal-header {
+      background-color: #198754; /* green background */
+      color: #fff; /* ✅ white text for the header */
+    }
+
+    #successModal .modal-body {
+      color: #222; /* ✅ change this if you want the message text a different color */
+    }
+
+/* Footer */
+footer {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+}
